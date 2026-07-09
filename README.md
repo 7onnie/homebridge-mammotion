@@ -1,8 +1,18 @@
-# Homebridge Mammotion
+<h1 align="center">homebridge-mammotion</h1>
 
-[![license-mit](https://badgen.net/static/license/mit/blue)](https://github.com/willmot/homebridge-mammotion/blob/main/LICENSE)
+<p align="center">
+  Provides Homebridge control for Mammotion mowers using the PyMammotion stack used by the Home Assistant integration.
+</p>
 
-Provides Homebridge control for Mammotion mowers using the `PyMammotion` stack used by the Home Assistant integration.
+<!-- BADGES:START -->
+<p align="center">
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/7onnie/homebridge-mammotion"></a>
+  <a href="https://buymeacoffee.com/7onnie"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black"></a>
+</p>
+<!-- BADGES:END -->
+
+> [!NOTE]
+> Fork of [willmot/homebridge-mammotion](https://github.com/willmot/homebridge-mammotion).
 
 This plugin was heavily informed by the Mammotion Home Assistant work from `mikey0000` and by the Reddit guide showing Mammotion Yuka zone selection in Apple Home.
 
